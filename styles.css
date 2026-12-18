@@ -13,3 +13,14 @@ img[src$="0909e0da55672da9.webp"],img[src$="1f4c0551dfdac1a9.webp"]{clip-path:in
 img[src$="88510168e138405e.webp"]{clip-path:inset(0 round 1.4% / 2.1%)}
 dialog{padding:12px 16px 16px}.lightbox-toolbar{position:sticky;top:0;display:flex;justify-content:flex-end;z-index:2;margin-bottom:12px}.close{position:relative;display:grid;place-items:center;float:none;margin:0;width:40px;height:40px;padding:0;flex-shrink:0;border-radius:50%;background:#171827;color:#fff}.close span{position:relative;width:18px;height:18px;display:block}.close span::before,.close span::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:2px;border-radius:2px;background:currentColor;transform:translate(-50%,-50%) rotate(45deg)}.close span::after{transform:translate(-50%,-50%) rotate(-45deg)}.close:hover{background:#4b45c5}
 @media(max-width:480px){.brand .avatar{width:42px;height:42px}.brand{gap:9px}.brand small{font-size:11px}.mast nav{gap:12px}.mast nav a{font-size:14px}}
+
+/* Final screenshot presentation: match the original rounded screen bounds at every scale. */
+.thumb img,.zoom img,dialog>img{border-radius:12px;box-shadow:none;background:transparent}
+.thumb img{border-radius:10px}
+img[src$="70312210e0e02113.webp"]{clip-path:inset(0 round 3.6% / 5.8%)}
+img[src$="6ade230664344202.webp"]{clip-path:inset(2.7% 5.2% 3.9% round 4.7% / 3%)}
+img[src$="8ffd6f2fe8f55175.webp"]{clip-path:inset(0 round 10.5% / 5.1%)}
+img[src$="ec7a4b5dc56e1405.webp"]{clip-path:inset(0 round 2% / 3.2%)}
+img[src$="0909e0da55672da9.webp"],img[src$="1f4c0551dfdac1a9.webp"]{clip-path:inset(0 round 8% / 3.7%)}
+img[src$="88510168e138405e.webp"]{clip-path:inset(2.1% 1.2% 0 round 12px)}
+dialog>img{display:block;border-radius:12px;overflow:hidden}
