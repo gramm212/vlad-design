@@ -1,1 +1,0 @@
-# vlad-design.github.io
