@@ -3,24 +3,21 @@
 /* Portrait and project detail navigation */
 .brand .avatar{width:48px;height:48px;border-radius:50%;object-fit:cover;flex-shrink:0;object-position:50% 40%;border:1px solid #dfe1e7}
 .back.secondary{margin:30px 0 35px;color:var(--ink);font-weight:600;background:white}.back.secondary:hover{border-color:var(--accent);color:var(--accent)}
-/* Clip formerly transparent pixels at the original asset bounds, without modifying UI content. */
+/* Screenshot presentation */
 .thumb img,.zoom img,dialog>img{box-shadow:none}
-img[src$="70312210e0e02113.webp"]{clip-path:inset(0 round 2.8% / 4.5%)}
-img[src$="6ade230664344202.webp"]{clip-path:inset(0 round 4.4% / 2.6%)}
-img[src$="8ffd6f2fe8f55175.webp"]{clip-path:inset(0 round 9.5% / 4.6%)}
-img[src$="ec7a4b5dc56e1405.webp"]{clip-path:inset(0 round 1.6% / 2.6%)}
-img[src$="0909e0da55672da9.webp"],img[src$="1f4c0551dfdac1a9.webp"]{clip-path:inset(0 round 7.1% / 3.4%)}
-img[src$="88510168e138405e.webp"]{clip-path:inset(0 round 1.4% / 2.1%)}
 dialog{padding:12px 16px 16px}.lightbox-toolbar{position:sticky;top:0;display:flex;justify-content:flex-end;z-index:2;margin-bottom:12px}.close{position:relative;display:grid;place-items:center;float:none;margin:0;width:40px;height:40px;padding:0;flex-shrink:0;border-radius:50%;background:#171827;color:#fff}.close span{position:relative;width:18px;height:18px;display:block}.close span::before,.close span::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:2px;border-radius:2px;background:currentColor;transform:translate(-50%,-50%) rotate(45deg)}.close span::after{transform:translate(-50%,-50%) rotate(-45deg)}.close:hover{background:#4b45c5}
 @media(max-width:480px){.brand .avatar{width:42px;height:42px}.brand{gap:9px}.brand small{font-size:11px}.mast nav{gap:12px}.mast nav a{font-size:14px}}
 
-/* Final screenshot presentation: match the original rounded screen bounds at every scale. */
+
+/* Image clipping follows the original screenshot perimeter, not the card frame. */
 .thumb img,.zoom img,dialog>img{border-radius:12px;box-shadow:none;background:transparent}
 .thumb img{border-radius:10px}
-img[src$="70312210e0e02113.webp"]{clip-path:inset(0 round 3.6% / 5.8%)}
-img[src$="6ade230664344202.webp"]{clip-path:inset(2.7% 5.2% 3.9% round 4.7% / 3%)}
-img[src$="8ffd6f2fe8f55175.webp"]{clip-path:inset(0 round 10.5% / 5.1%)}
-img[src$="ec7a4b5dc56e1405.webp"]{clip-path:inset(0 round 2% / 3.2%)}
-img[src$="0909e0da55672da9.webp"],img[src$="1f4c0551dfdac1a9.webp"]{clip-path:inset(0 round 8% / 3.7%)}
-img[src$="88510168e138405e.webp"]{clip-path:inset(2.1% 1.2% 0 round 12px)}
-dialog>img{display:block;border-radius:12px;overflow:hidden}
+.thumb.mobile img{width:auto;height:auto;max-width:48%;max-height:100%;object-fit:fill;flex-shrink:0}
+.zoom img,dialog>img{width:auto;height:auto;object-fit:fill}
+img[src$="70312210e0e02113.webp"]{border-radius:0;clip-path:inset(.53% .39% round 3.59% / 5.72%)}
+img[src$="6ade230664344202.webp"]{border-radius:0;clip-path:inset(3.11% 5.97% 4.53% round 5.73% / 3.43%)}
+img[src$="8ffd6f2fe8f55175.webp"]{border-radius:0;clip-path:inset(.32% .57% round 10.73% / 5.13%)}
+img[src$="ec7a4b5dc56e1405.webp"]{border-radius:0;clip-path:inset(.45% .28% round 2.18% / 3.48%)}
+img[src$="0909e0da55672da9.webp"],img[src$="1f4c0551dfdac1a9.webp"]{border-radius:0;clip-path:inset(.23% .50% round 8.49% / 3.89%)}
+img[src$="88510168e138405e.webp"]{border-radius:0;clip-path:inset(3.42% 1.62% .32% round 2.07% / 2.91%)}
+.view span{line-height:1;font-size:20px}
